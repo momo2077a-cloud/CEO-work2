@@ -1,0 +1,7 @@
+Write a function that uses lambda to write two functions and distinguish between even and odd numbers in one line.
+even=lambeda x:True if x%2==0else false
+odd=lambeda x:True if x%2=0 else false
+print(even(4))
+print(odd(7))
+taha hashemi
+kave jafary
